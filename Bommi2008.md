@@ -1,7 +1,7 @@
 #  Kinase requirements in human cells: III. Altered kinase requirements in VHL-/- cancer cells detected in a pilot synthetic lethal screen.
     
 
-* [Bommi-Reddy A, Proc Natl Acad Sci U S A. 105(43):16484-9.] ( https://pubmed.ncbi.nlm.nih.gov/18948595 "Bommi-Reddy et al 2008")
+* [Bommi-Reddy A, Proc Natl Acad Sci U S A. 105(43):16484-9]( https://pubmed.ncbi.nlm.nih.gov/18948595 "Bommi-Reddy et al 2008")
    
 
 The paper describes the use of two cell types: 786-O (Table S4) and RCC4 (Table S5).
