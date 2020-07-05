@@ -14,10 +14,10 @@ This page describes the individual publications used to generate the synthetic l
 * [Luo et al 2008](Luo2008 "Luo et al 2008")
 * [Bommi-Reddy et al 2008](Bommi2008 "Bommi-Reddy et al 2008")
 * [Turner et al 2008](Tuner2008)
-* [Steckel et al 2012)(Steckel2012)
+* [Steckel et al 2012](Steckel2012)
+* [Lord et al 2008](Lord2008)
 
 
-lord2008 = idg2sl.parse_lord_2008('data/lord-PARP1-2008.tsv', symbol2ncbi)
 toyoshima2008 = idg2sl.parse_toyoshima_2008('data/toyoshima-MYC-2008.tsv', symbol2ncbi)
 
 shen2015 = idg2sl.parse_Shen2015('data/Shen_2015.tsv', symbol2ncbi)
