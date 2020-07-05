@@ -11,9 +11,9 @@ This page describes the individual publications used to generate the synthetic l
 
 ## Finished
 
-* 
+* [Luo et al 2008](Luo2008 "Luo et al 2008")
 
-luo2008 = idg2sl.parse_luo2009_supplemental_file_S3('data/luo2009.tsv', symbol2ncbi)
+
 bommi2008 = idg2sl.parse_bommi_reddi_2008('data/bommi-reddy-2008.tsv', symbol2ncbi)
 turner_list = idg2sl.parse_turner_2008('data/turner-PARP1-2008.tsv', symbol2ncbi)
 
