@@ -16,9 +16,8 @@ This page describes the individual publications used to generate the synthetic l
 * [Turner et al 2008](Tuner2008)
 * [Steckel et al 2012](Steckel2012)
 * [Lord et al 2008](Lord2008)
-* [Toyoshimaet al 2012](Toyoshima2012)
+* [Toyoshima et al 2012](Toyoshima2012)
+* [Shen et al 2015](Shen2015)
 
 
-
-shen2015 = idg2sl.parse_Shen2015('data/Shen_2015.tsv', symbol2ncbi)
 pathak2015 = idg2sl.parse_pathak_2015(symbol2ncbi)  # 2 SL Interactions, hardcoded
