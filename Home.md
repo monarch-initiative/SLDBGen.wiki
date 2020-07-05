@@ -12,9 +12,9 @@ This page describes the individual publications used to generate the synthetic l
 ## Finished
 
 * [Luo et al 2008](Luo2008 "Luo et al 2008")
+* [Bommi-Reddy et al 2008](Bommi2008 "Bommi-Reddy et al 2008")
 
 
-bommi2008 = idg2sl.parse_bommi_reddi_2008('data/bommi-reddy-2008.tsv', symbol2ncbi)
 turner_list = idg2sl.parse_turner_2008('data/turner-PARP1-2008.tsv', symbol2ncbi)
 
 steckel2012 = idg2sl.parse_steckel_2012('data/steckel-2012-KRAS.tsv', symbol2ncbi)
