@@ -1,0 +1,7 @@
+# A synthetic lethality screen using a focused siRNA library to identify sensitizers to dasatinib therapy for the treatment of epithelial ovarian cancer. 
+
+* [Pathak, H. B. et al., 2015. PLoS One 10, e0144126](https://pubmed.ncbi.nlm.nih.gov/26637171/)
+
+We hypothesized that synthetic lethality screens performed using a cogently designed siRNA library would identify second-site molecular targets that could synergize with Src-family kinases (SFK) inhibition and improve dasatinib efficacy. Using a systematic approach, we performed primary siRNA screening using a library focused on 638 genes corresponding to a network centered on EGFR, HER2, and the SFK-scaffolding proteins BCAR1, NEDD9, and EFS to screen EOC cells in combination with dasatinib. We followed up with validation studies including deconvolution screening, quantitative PCR to confirm effective gene silencing, correlation of gene expression with dasatinib sensitivity, and assessment of the clinical relevance of hits using TCGA ovarian cancer data. A refined list of five candidates (CSNK2A1, DAG1, GRB2, PRKCE, and VAV1) was identified as showing the greatest potential for improving sensitivity to dasatinib in EOC. Of these, CSNK2A1, which codes for the catalytic alpha subunit of protein kinase CK2, was selected for additional evaluation. Synergistic activity of the clinically relevant inhibitor of CK2, CX-4945, with dasatinib in reducing cell proliferation and increasing apoptosis was observed across multiple EOC cell lines. 
+
+Summary -- 2 SL pairs found
