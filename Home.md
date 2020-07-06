@@ -21,4 +21,5 @@ This page describes the individual publications used to generate the synthetic l
 * [Shen et al 2015](Shen2015)
 * [Pathak et al 2015](Pathak2015)
 * [Srivas et al 2016](Srivas2016)
+* [Shen et al 2017](Shen2017)
 
