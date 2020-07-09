@@ -12,14 +12,17 @@ This page describes the individual publications used to generate the synthetic l
 
 ## Finished
 
-* [Luo et al 2008](Luo2008 "Luo et al 2008")
 * [Bommi-Reddy et al 2008](Bommi2008 "Bommi-Reddy et al 2008")
-* [Turner et al 2008](Tuner2008)
-* [Steckel et al 2012](Steckel2012)
 * [Lord et al 2008](Lord2008)
-* [Toyoshima et al 2012](Toyoshima2012)
-* [Shen et al 2015](Shen2015)
+* [Luo et al 2008](Luo2008 "Luo et al 2008")
 * [Pathak et al 2015](Pathak2015)
-* [Srivas et al 2016](Srivas2016)
+* [Reid et al, 2016](Reid2016)
+* [Shen et al 2015](Shen2015)
 * [Shen et al 2017](Shen2017)
+* [Srivas et al 2016](Srivas2016)
+* [Steckel et al 2012](Steckel2012)
+* [Toyoshima et al 2012](Toyoshima2012)
+* [Turner et al 2008](Tuner2008)
+
+
 
