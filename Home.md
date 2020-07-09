@@ -24,5 +24,7 @@ This page describes the individual publications used to generate the synthetic l
 * [Toyoshima et al 2012](Toyoshima2012)
 * [Turner et al 2008](Tuner2008)
 
-
+## Rejected
+The following papers were considered for inclusion but deemed not to be appropriate.
+* [Rejected papers](Rejected)
 
