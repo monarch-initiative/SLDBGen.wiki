@@ -7,6 +7,7 @@ This page describes the individual publications used to generate the synthetic l
 
 * [Wang et al 2017](Wang2017 "Wang et al, 2017")
 * [Han et al 2017](Han2017)
+* [Blomen et al 2015](Blomen2015)
 
 
 
