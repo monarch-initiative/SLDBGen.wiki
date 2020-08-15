@@ -5,7 +5,7 @@ This page describes the individual publications used to generate the synthetic l
 
 ## Work in progress
 
-* [Han et al 2017](Han2017)
+*
 
 
 
@@ -13,6 +13,7 @@ This page describes the individual publications used to generate the synthetic l
 ## Finished
 * [Blomen et al 2015](Blomen2015)
 * [Bommi-Reddy et al 2008](Bommi2008 "Bommi-Reddy et al 2008")
+* [Han et al 2017](Han2017)
 * [Lord et al 2008](Lord2008)
 * [Luo et al 2008](Luo2008 "Luo et al 2008")
 * [Pathak et al 2015](Pathak2015)
